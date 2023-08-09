@@ -12,7 +12,7 @@
 
 ```
 
-  //    글 작성페이지
+    * 글 작성페이지
     @GetMapping("/write")
     public String csWriteForm(HttpServletRequest req) {
 
@@ -41,7 +41,7 @@
 <div markdown="1">
 
 ```
-
+   * 글 등록하기 
    <insert id="insert">
         <selectKey keyProperty="csNumber" order="BEFORE" resultType="long">
             select SEQ_CS.nextval from dual
