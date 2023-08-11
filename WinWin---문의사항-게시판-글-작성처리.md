@@ -56,17 +56,11 @@
 </div>
 </details>
 
-
-
 <details>
-<summary></summary>
+<summary>QnA 글 작성하기</summary>
 <div markdown="1">
 
-```
-
-
-
-```
+![문의사항 글 작성하기](https://github.com/dnjsckdtlr/winwin/assets/118125610/9a1493c5-a565-4151-bb88-68e80ec9b36e)
 
 </div>
 </details>
