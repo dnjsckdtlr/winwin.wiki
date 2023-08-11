@@ -80,13 +80,6 @@
         WHERE CS_NUMBER = #{csNumber}
     </update>
 
-
-    <delete id="delete">
-        DELETE
-        FROM CS
-        WHERE CS_NUMBER = #{csNumber}
-    </delete>
-
 ```
 
 </div>
