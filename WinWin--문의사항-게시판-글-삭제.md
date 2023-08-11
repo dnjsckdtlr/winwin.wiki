@@ -7,11 +7,20 @@
 
 
 <details>
-<summary> </summary>
+<summary>CsReplyRestController</summary>
 <div markdown="1">
 
 ```
+@GetMapping("/{commentNumber}")
+    public CsReplyVo commentView(@PathVariable("commentNumber") Long commentNumber) {
+        return csReplyService.findComment(commentNumber);
+    }
 
+
+    @DeleteMapping("/{commentNumber}")
+    public void commentRemove(@PathVariable("commentNumber") Long commentNumber) {
+        csReplyService.remove(commentNumber);
+    }
   
 
 ```
@@ -22,11 +31,17 @@
 
 
 <details>
-<summary></summary>
+<summary>CsCommentDto</summary>
 <div markdown="1">
 
 ```
-
+public class CsCommentDto {
+    private Long commentNumber;
+    private String commentContent;
+    private String commentDate;
+    private Long userNumber;
+    private Long csNumber;
+}
 
 ```
 
@@ -34,13 +49,15 @@
 </details>
 
 <details>
-<summary> </summary>
+<summary>CsCommentMapper</summary>
 <div markdown="1">
 
+```
+//     삭제
+    public void delete(Long commentNumber);
+}
 
-
-
-
+```
 
 </div>
 </details>
