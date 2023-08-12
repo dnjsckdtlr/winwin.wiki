@@ -88,7 +88,7 @@
 
 
 <details>
-<summary>QnA 글 수정하기</summary>
+<summary>문의사항 글 수정하기</summary>
 <div markdown="1">
 
 ![문의사항 글 수정하기 ](https://github.com/dnjsckdtlr/winwin/assets/118125610/a1e8ffd0-d50f-413d-a96d-7ed45a170380)
