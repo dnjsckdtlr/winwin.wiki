@@ -61,3 +61,18 @@ public class CsCommentDto {
 
 </div>
 </details>
+
+
+<details>
+<summary>CsCommentMapperxml</summary>
+<div markdown="1">
+
+```
+//     삭제
+    public void delete(Long commentNumber);
+}
+
+```
+
+</div>
+</details>
