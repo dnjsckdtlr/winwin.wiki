@@ -57,7 +57,7 @@
 </details>
 
 <details>
-<summary>QnA 글 작성하기</summary>
+<summary>문의사항 글 작성하기</summary>
 <div markdown="1">
 
 
