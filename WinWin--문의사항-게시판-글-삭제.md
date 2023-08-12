@@ -68,9 +68,12 @@ public class CsCommentDto {
 <div markdown="1">
 
 ```
-//     삭제
-    public void delete(Long commentNumber);
-}
+  <delete id="delete">
+        DELETE
+        FROM CS
+        WHERE CS_NUMBER = #{csNumber}
+    </delete>
+
 
 ```
 ![관리자 삭제기능](https://github.com/dnjsckdtlr/winwin/assets/118125610/3568d34d-c143-4f61-8c5a-245b15f78935)
